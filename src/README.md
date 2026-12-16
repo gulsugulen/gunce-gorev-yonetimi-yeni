@@ -12,7 +12,7 @@ Günce, React kullanılarak geliştirilmiş modern bir görev yönetim uygulamas
 - Görevleri tamamlandı olarak işaretleme
 - Görev arama
 - Görevleri filtreleme
-- Toplam, tamamlanan ve bekleyen görev istatistikleri
+- Görev istatistiklerini görüntüleme
 - LocalStorage ile verileri saklama
 - Mobil uyumlu tasarım
 
@@ -35,8 +35,6 @@ npm run dev
 ```
 
 ## Derleme
-
-Projeyi yayına hazırlamak için:
 
 ```bash
 npm run build
